@@ -20,6 +20,7 @@
 - 🤖 Uso IA de verdade no desenvolvimento: eu escrevo a especificação, os agentes implementam e eu reviso. É o tal do **SDD** (Spec-Driven Development).
 - 🧱 Gosto de API bem desenhada, arquitetura limpa e teste rodando antes do deploy.
 - 📐 Sou formado em Matemática. O código veio depois e ficou.
+- 📨 Estudando mensageria (**RabbitMQ**) e microservices. Em breve, um projeto de e-commerce distribuído aqui no perfil.
 
 ### 🚀 O que eu construí
 
@@ -46,8 +47,9 @@
 
 **Em volta:** Blazor · MudBlazor · .NET MAUI · Docker
 
+**Estudando agora:** RabbitMQ · Microservices · Arquitetura orientada a eventos
 ### 📫 Bora conversar
 
-<a href="https://www.linkedin.com/in/SEU-USUARIO">
+<a href="https://www.linkedin.com/in/luizfelipesilvasantos">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
 </a>
