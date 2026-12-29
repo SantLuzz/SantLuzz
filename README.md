@@ -63,9 +63,9 @@
 
 **No centro:** C# · .NET · ASP.NET Core · Minimal API · EF Core · SQL Server · PostgreSQL · xUnit
 
-**Em volta:** Blazor · MudBlazor · .NET MAUI · Docker
+**Em volta:** Blazor · MudBlazor · .NET MAUI · Docker · MongoDB
 
-**Estudando agora:** Microservices · RabbitMQ · Event-Driven Architecture · Sistemas distribuídos
+**Estudando agora:** Microservices · RabbitMQ · Event-Driven Architecture (EDA) · Sistemas distribuídos
 
 ### 📫 Bora conversar
 
