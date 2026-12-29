@@ -10,6 +10,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" title=".NET" width="44" height="44" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" title="SQL Server" width="44" height="44" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="44" height="44" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="44" height="44" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="44" height="44" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" title="RabbitMQ" width="44" height="44" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="44" height="44" />
@@ -50,6 +51,12 @@
       <p><code>.NET 8</code> <code>Minimal API</code> <code>Blazor WASM</code> <code>SQL Server</code></p>
     </td>
     <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+  <h4><a href="https://github.com/SantLuzz/PlayCatalog">PlayCatalog</a></h4>
+  <p>Projeto de estudos baseado em curso da freeCodeCamp: API REST de catálogo com operações CRUD e persistência em MongoDB.</p>
+  <p>📚 Estudos · 🔧 CRUD · 🍃 NoSQL</p>
+  <p><code>.NET 10</code> <code>ASP.NET Core</code> <code>MongoDB</code> <code>Swagger</code></p>
+</td>
   </tr>
 </table>
 
