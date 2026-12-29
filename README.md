@@ -50,13 +50,12 @@
       <p>📅 Agendamento · 💰 Financeiro · 🔐 Identity</p>
       <p><code>.NET 8</code> <code>Minimal API</code> <code>Blazor WASM</code> <code>SQL Server</code></p>
     </td>
-    <td width="50%" valign="top"></td>
     <td width="50%" valign="top">
-  <h4><a href="https://github.com/SantLuzz/PlayCatalog">PlayCatalog</a></h4>
-  <p>Projeto de estudos baseado em curso da freeCodeCamp: API REST de catálogo com operações CRUD e persistência em MongoDB.</p>
-  <p>📚 Estudos · 🔧 CRUD · 🍃 NoSQL</p>
-  <p><code>.NET 10</code> <code>ASP.NET Core</code> <code>MongoDB</code> <code>Swagger</code></p>
-</td>
+      <h4><a href="https://github.com/SantLuzz/PlayCatalog">PlayCatalog</a></h4>
+      <p>Projeto de estudos baseado em curso da freeCodeCamp: API REST de catálogo com operações CRUD e persistência em MongoDB.</p>
+      <p>📚 Estudos · 🔧 CRUD · 🍃 NoSQL</p>
+      <p><code>.NET 10</code> <code>ASP.NET Core</code> <code>MongoDB</code> <code>Swagger</code></p>
+    </td>
   </tr>
 </table>
 
